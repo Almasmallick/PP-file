@@ -1,0 +1,13 @@
+line,fy2024_25_rs_cr,fy2023_24_rs_cr,source_page,value_type,note
+Surplus brought forward from operating section,1359.49,1248.82,S41 P&L printed p12 (PDF p16),reported,Operating income less operating expenditure as presented
+Operating expenditure (typewise total),1101.27,1035.52,S41 printed p14 (PDF p18),reported,"Includes salaries 526.95, depreciation 73.50, maintenance dredging 86.02"
+Add: finance & miscellaneous income,370.07,273.18,S41 printed p12 (PDF p16),reported,"Incl. prior-period income 238.48, interest on reserve investments 81.72"
+Less: finance & misc. expenditure (Schedule XII total),2761.29,1772.13,"S41 printed p12, Sched. XII printed p31 (PDF p16, p37)",reported,P&L shows 2136.52 + pension provision 600.00 + gratuity provision 24.77; FY2023-24 Schedule XII prints 1772.15 vs P&L 1772.13
+  of which contribution to pension fund,2176.50,1579.30,S41 Sched. XII printed p31 (PDF p37),reported,Includes the 600.00 provision shown separately on the P&L (inferred from totals reconciling)
+  of which contribution to group gratuity fund,317.21,121.75,S41 Sched. XII printed p31,reported,Includes 24.77 provision (inferred)
+"  of which prior-period items (depreciation, rectification, refunds, wage arrears)",203.64,51.72,S41 Sched. XII printed p31,calculated (sum of reported lines),32.20 + 154.57 + 1.63 + 15.24 (FY2023-24: 0.09 + 39.69 + 1.29 + 10.65)
+"  of which other (insurance, capital-disposal transfer, bank charges, others)",63.94,19.38,S41 Sched. XII printed p31,calculated (sum of reported lines),14.54 + 3.53 + 0.03 + 45.84. No interest-on-borrowings line exists in Schedule XII
+Surplus / (deficit) before tax,-1031.73,-250.13,"S41 printed p12, p13, p15 (PDF p16, p17, p19)",reported,Reconciles: 1359.49 + 370.07 - 2761.29 = -1031.73
+Retirement-benefit charges as multiple of operating surplus,1.83x,1.36x,calculated,calculated,(2176.50 + 317.21) / 1359.49; (1579.30 + 121.75) / 1248.82
+Profit after tax (after deferred-tax credit),-900.01,209.46,S41 printed p13 (PDF p17),reported,FY2023-24 positive only because of a 459.59 deferred-tax credit
+Pension liability per actuarial valuation vs fund balance (31 Mar 2025),13061.43 vs 11742.17,n/a,"S41 Audit comment B.1, printed p84 (PDF p90)",reported (audit),"Audit: under-provision of 905.95 cr across pension, gratuity and leave funds, flagged since 2012-13; management reply puts shortfall at 678.43 cr"

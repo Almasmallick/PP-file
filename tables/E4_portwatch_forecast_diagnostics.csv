@@ -1,0 +1,13 @@
+port,PortWatch geography,official overseas CAGR FY21-25 %,PortWatch trade CAGR FY21-25 %,gap pp,YoY same direction (of 4),Module D cargo verdict,coastal share of FY21-25 increase %,forecast CAGR FY25-30 %,effect on forecast confidence,Module D note,correction applied
+DPA,DPA,7.0341,0.1333,-6.9009,3.0,trend partly corroborated,1.8411,3.0555,partial support,"D: PortWatch sees 27-40% of official overseas tonnes and no growth; growth is international, so unresolved (Vadinar offshore hypothesis, untested)",none
+MbPA,MBPA_JNPA,10.0459,11.7867,1.7408,4.0,trend corroborated,1.8067,0.0,supports official trend,combined with Mumbai in PortWatch,none
+JNPA,MBPA_JNPA,10.0459,11.7867,1.7408,4.0,trend corroborated,1.8067,2.0682,supports official trend,combined with Mumbai in PortWatch,none
+MoPA,MoPA,-9.6233,3.6641,13.2874,2.0,trend not corroborated,-77.2021,0.0,divergent: lower confidence,D: official overseas -9.6%/yr vs PortWatch +3.7%/yr; 92-163 zero-call days per FY; unresolved,none
+NMPA,NMPA,9.6069,11.3065,1.6996,3.0,trend corroborated,-20.2944,0.8499,supports official trend,,none
+CoPA,CoPA,5.4248,16.4451,11.0203,4.0,trend partly corroborated,23.2,4.1424,partial support,,none
+VOCPA,VOCPA,8.9078,9.3678,0.46,3.0,trend corroborated,13.3938,0.0,supports official trend,,none
+ChPA,ChPA,6.4922,2.726,-3.7662,2.0,trend not corroborated,4.8203,0.0,divergent: lower confidence,,none
+KPL,KPL,18.2167,9.354,-8.8627,4.0,trend partly corroborated,37.7886,4.994,partial support,,none
+VPA,VPA,4.4994,-4.0622,-8.5616,2.0,trend not corroborated,20.1095,0.0,divergent: lower confidence,"D: PortWatch ratio fell 1.59 -> 1.00, PortWatch -4.1%/yr vs official +4.5%/yr; unresolved",none
+PPA,PPA,0.8152,6.0447,5.2295,2.0,trend not corroborated,92.2476,4.0686,not informative: growth mainly coastal,D: 92% of recent growth is coastal (invisible to PortWatch); PortWatch volatile,none
+SMP,SMP,1.1943,4.8763,3.682,2.0,trend not corroborated,-5.0388,0.0,divergent: lower confidence,,none

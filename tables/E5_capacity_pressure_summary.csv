@@ -1,0 +1,14 @@
+series,utilisation FY2024-25 %,projected utilisation FY2029-30 % (central),projected utilisation FY2029-30 % (80% high),band FY2029-30 (central),first year central >= 60%,additional capacity needed for <= 60% (central) MT,headroom FY2029-30 MT (central),pressure summary
+DPA,50.7692,59.014,67.2213,40-60%,not by FY2029-30,0.0,121.2243,watch: only the high case reaches 60%
+MbPA,79.341,79.341,104.0727,above 60% band,FY2025-26,27.8833,17.87,potential pressure: high case exceeds stated capacity
+JNPA,63.1521,69.9586,100.0261,above 60% band,FY2025-26,24.211,43.8214,potential pressure: high case exceeds stated capacity
+MoPA,28.5962,28.5962,39.3831,below 40% (substantial apparent headroom),not by FY2029-30,0.0,45.27,substantial apparent headroom
+NMPA,40.0226,41.7526,46.9411,40-60%,not by FY2029-30,0.0,66.9612,adequate apparent capacity
+CoPA,46.8944,57.446,67.0909,40-60%,not by FY2029-30,0.0,34.256,watch: only the high case reaches 60%
+VOCPA,33.7923,33.7923,45.4267,below 40% (substantial apparent headroom),not by FY2029-30,0.0,81.74,substantial apparent headroom
+ChPA,40.4118,40.4118,49.6218,40-60%,not by FY2029-30,0.0,81.04,adequate apparent capacity
+KPL,49.9072,63.6775,104.6862,above 60% band,FY2028-29,5.9452,35.2329,potential pressure: high case exceeds stated capacity
+VPA,53.4031,53.4031,66.9335,40-60%,not by FY2029-30,0.0,72.09,watch: only the high case reaches 60%
+PPA,51.9103,63.3652,70.7579,above 60% band,FY2028-29,16.2513,106.1492,potential pressure: central case above 60%
+SMP,68.7487,68.7487,83.0802,above 60% band,FY2025-26,13.5633,29.07,potential pressure: central case above 60%
+SUM12,50.8567,56.2908,64.8936,40-60%,not by FY2029-30,0.0,734.725,watch: only the high case reaches 60%

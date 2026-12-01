@@ -1,0 +1,12 @@
+item,plan_c2008,actual,actual_period,unit,plan_source,actual_source,value_type,note
+"Major-port traffic, base year",519.16,519.16,FY2007-08,MT,S03 Appendix I p36; text p2,S03 p2 (actuals),reported,Same 12 authorities as today (Ennore = Kamarajar; Kolkata incl. Haldia)
+"All-India port traffic, base year",739.16,739.16,FY2007-08,MT,S03 p2,S03 p2,reported,Major share 70.2% (calculated)
+Major-port traffic forecast vs actual,1595.07,854.86,FY2024-25 (plan year FY2025-26),MT,S03 Appendix I p36,"CLEAN v4 01_OPERATIONS, ALL cargo_handled",reported,Actual = 53.6% of forecast. One-year mismatch in period; FY2025-26 major-port actual not in project data
+All-India port traffic actual,n/a (plan forecasts major ports only),1597.27,FY2024-25,MT,n/a,"CLEAN v4 01_OPERATIONS, INDIA cargo_handled (BPS 3.1.1)",reported,NOT like-for-like with the plan's major-port forecast: context comparison only
+Implied CAGR,"6.43%/yr (major, FY2007-08 to FY2025-26, 18 y)","2.98%/yr major; 4.64%/yr all-India (FY2007-08 to FY2024-25, 17 y)",as stated,%/yr,calculated,calculated,calculated,Even the national market grew slower than the plan assumed for major ports
+Counterfactual major cargo at constant FY2007-08 share,n/a,1121.9,FY2024-25,MT,n/a,calculated = 1597.27 x 70.24%,assumed (counterfactual),"Constant-share assumption is illustrative, not a forecast"
+Gap decomposition: share shift to non-major ports,n/a,267.0 (36%),FY2024-25,MT,n/a,calculated = 1121.9 - 854.86,calculated,Part of the 740.2 MT gap explained by lost share
+Gap decomposition: slower total growth than plan,n/a,473.2 (64%),FY2024-25,MT,n/a,calculated = 1595.07 - 1121.9,calculated,Part explained by the whole market growing slower than the plan's major-port path
+Container traffic forecast vs actual,679.97,193.52,FY2024-25,MT,S03 Appendix I p36,CLEAN v4 container_cargo ALL,reported,Largest single commodity miss (-486 MT); iron ore 139.52 vs 49.32; POL 335.95 vs 234.36; coal 189.61 vs 150.16
+Major-port capacity planned vs stated,2073.50,1680.94,end FY2024-25,MT/yr,"S03 Appendix I p36 (B. Capacity, planned 2025-26)",C1_capacity_utilisation.csv SUM12 (BPS Table 1.6),reported,81% of planned capacity vs 54% of forecast cargo. Capacity definitions may differ between plan and BPS
+Capacity realised by port (% of 2025-26 plan),see note,see note,end FY2024-25,%,S03 p36,C1_capacity_utilisation.csv,calculated,"Paradip 177, Tuticorin 132, Chennai 120, Cochin 116, Kandla/DPA 111, NMPA 105, Vizag 81, Mormugao 62, Kamarajar 55, Mumbai 52, Kolkata 42, JNPT 37"

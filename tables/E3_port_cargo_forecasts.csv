@@ -1,0 +1,61 @@
+series,fy,h,forecast_mt,lower80_mt,upper80_mt,model,yoy_pct,cumulative vs FY2024-25 %,forecast CAGR FY2024-25->FY2029-30 %,historical CAGR FY2010-11->FY2024-25 %,rationale
+DPA,FY2025-26,1,155.0371,149.8454,164.3337,drift,3.248,3.248,3.0555,4.427,"drift: within 1 pp of best (linear), simpler"
+DPA,FY2026-27,2,159.9143,152.3939,173.6416,drift,3.1458,6.4959,3.0555,4.427,"drift: within 1 pp of best (linear), simpler"
+DPA,FY2027-28,3,164.7914,155.3508,182.2802,drift,3.0498,9.7439,3.0555,4.427,"drift: within 1 pp of best (linear), simpler"
+DPA,FY2028-29,4,169.6686,158.4954,190.6264,drift,2.9596,12.9919,3.0555,4.427,"drift: within 1 pp of best (linear), simpler"
+DPA,FY2029-30,5,174.5457,161.7455,198.8205,drift,2.8745,16.2398,3.0555,4.427,"drift: within 1 pp of best (linear), simpler"
+MbPA,FY2025-26,1,68.63,64.0407,77.4842,naive,0.0,0.0,0.0,1.6483,"naive: within 1 pp of best (linear), simpler; no model beat naive by > 1 pp"
+MbPA,FY2026-27,2,68.63,62.2308,81.4783,naive,0.0,0.0,0.0,1.6483,"naive: within 1 pp of best (linear), simpler; no model beat naive by > 1 pp"
+MbPA,FY2027-28,3,68.63,60.8768,84.6821,naive,0.0,0.0,0.0,1.6483,"naive: within 1 pp of best (linear), simpler; no model beat naive by > 1 pp"
+MbPA,FY2028-29,4,68.63,59.7582,87.4808,naive,0.0,0.0,0.0,1.6483,"naive: within 1 pp of best (linear), simpler; no model beat naive by > 1 pp"
+MbPA,FY2029-30,5,68.63,58.7898,90.0229,naive,0.0,0.0,0.0,1.6483,"naive: within 1 pp of best (linear), simpler; no model beat naive by > 1 pp"
+JNPA,FY2025-26,1,94.1057,91.0566,110.4221,drift,2.1556,2.1556,2.0682,2.5991,"drift: within 1 pp of best (cagr), simpler"
+JNPA,FY2026-27,2,96.0914,91.7181,120.4724,drift,2.1101,4.3111,2.0682,2.5991,"drift: within 1 pp of best (cagr), simpler"
+JNPA,FY2027-28,3,98.0771,92.6385,129.3723,drift,2.0665,6.4667,2.0682,2.5991,"drift: within 1 pp of best (cagr), simpler"
+JNPA,FY2028-29,4,100.0629,93.6837,137.7694,drift,2.0246,8.6223,2.0682,2.5991,"drift: within 1 pp of best (cagr), simpler"
+JNPA,FY2029-30,5,102.0486,94.8028,145.9081,drift,1.9845,10.7779,2.0682,2.5991,"drift: within 1 pp of best (cagr), simpler"
+MoPA,FY2025-26,1,18.13,14.9436,20.92,naive,0.0,0.0,0.0,-6.9978,naive: lowest WAPE
+MoPA,FY2026-27,2,18.13,13.7938,22.1978,naive,0.0,0.0,0.0,-6.9978,naive: lowest WAPE
+MoPA,FY2027-28,3,18.13,12.972,23.231,naive,0.0,0.0,0.0,-6.9978,naive: lowest WAPE
+MoPA,FY2028-29,4,18.13,12.3172,24.1393,naive,0.0,0.0,0.0,-6.9978,naive: lowest WAPE
+MoPA,FY2029-30,5,18.13,11.7678,24.9689,naive,0.0,0.0,0.0,-6.9978,naive: lowest WAPE
+NMPA,FY2025-26,1,45.0136,40.1821,47.4344,linear,-2.1656,-2.1656,0.8499,2.7315,"linear: within 1 pp of best (holt_damped), simpler"
+NMPA,FY2026-27,2,45.7599,38.9716,49.2786,linear,1.6579,-0.5436,0.8499,2.7315,"linear: within 1 pp of best (holt_damped), simpler"
+NMPA,FY2027-28,3,46.5062,38.2033,50.923,linear,1.6309,1.0784,0.8499,2.7315,"linear: within 1 pp of best (holt_damped), simpler"
+NMPA,FY2028-29,4,47.2525,37.6532,52.4716,linear,1.6047,2.7004,0.8499,2.7315,"linear: within 1 pp of best (holt_damped), simpler"
+NMPA,FY2029-30,5,47.9988,37.2363,53.9635,linear,1.5794,4.3225,0.8499,2.7315,"linear: within 1 pp of best (holt_damped), simpler"
+CoPA,FY2025-26,1,40.118,38.7206,43.0015,linear,6.2728,6.2728,4.1424,5.4871,linear: lowest WAPE
+CoPA,FY2026-27,2,41.6495,39.6128,45.9452,linear,3.8175,10.3298,4.1424,5.4871,linear: lowest WAPE
+CoPA,FY2027-28,3,43.181,40.6092,48.6972,linear,3.6771,14.3868,4.1424,5.4871,linear: lowest WAPE
+CoPA,FY2028-29,4,44.7125,41.6519,51.3709,linear,3.5467,18.4437,4.1424,5.4871,linear: lowest WAPE
+CoPA,FY2029-30,5,46.244,42.7195,54.0082,linear,3.4252,22.5007,4.1424,5.4871,linear: lowest WAPE
+VOCPA,FY2025-26,1,41.72,39.3007,47.622,naive,0.0,0.0,0.0,3.5126,"naive: within 1 pp of best (drift), simpler; no model beat naive by > 1 pp"
+VOCPA,FY2026-27,2,41.72,38.3402,50.3049,naive,0.0,0.0,0.0,3.5126,"naive: within 1 pp of best (drift), simpler; no model beat naive by > 1 pp"
+VOCPA,FY2027-28,3,41.72,37.6191,52.4656,naive,0.0,0.0,0.0,3.5126,"naive: within 1 pp of best (drift), simpler; no model beat naive by > 1 pp"
+VOCPA,FY2028-29,4,41.72,37.0217,54.359,naive,0.0,0.0,0.0,3.5126,"naive: within 1 pp of best (drift), simpler; no model beat naive by > 1 pp"
+VOCPA,FY2029-30,5,41.72,36.5033,56.0838,naive,0.0,0.0,0.0,3.5126,"naive: within 1 pp of best (drift), simpler; no model beat naive by > 1 pp"
+ChPA,FY2025-26,1,54.96,50.2287,60.2452,naive,0.0,0.0,0.0,-0.7953,"naive: within 1 pp of best (holt_damped), simpler; no model beat naive by > 1 pp"
+ChPA,FY2026-27,2,54.96,48.3903,62.5805,naive,0.0,0.0,0.0,-0.7953,"naive: within 1 pp of best (holt_damped), simpler; no model beat naive by > 1 pp"
+ChPA,FY2027-28,3,54.96,47.0254,64.4337,naive,0.0,0.0,0.0,-0.7953,"naive: within 1 pp of best (holt_damped), simpler; no model beat naive by > 1 pp"
+ChPA,FY2028-29,4,54.96,45.9047,66.0386,naive,0.0,0.0,0.0,-0.7953,"naive: within 1 pp of best (holt_damped), simpler; no model beat naive by > 1 pp"
+ChPA,FY2029-30,5,54.96,44.9395,67.4856,naive,0.0,0.0,0.0,-0.7953,"naive: within 1 pp of best (holt_damped), simpler; no model beat naive by > 1 pp"
+KPL,FY2025-26,1,51.0814,41.5768,63.7996,drift,5.5183,5.5183,4.994,11.1576,drift: lowest WAPE
+KPL,FY2026-27,2,53.7529,40.1749,73.6124,drift,5.2297,11.0367,4.994,11.1576,drift: lowest WAPE
+KPL,FY2027-28,3,56.4243,39.5003,82.9286,drift,4.9698,16.555,4.994,11.1576,drift: lowest WAPE
+KPL,FY2028-29,4,59.0957,39.1501,92.1863,drift,4.7345,22.0734,4.994,11.1576,drift: lowest WAPE
+KPL,FY2029-30,5,61.7671,38.9787,101.5456,drift,4.5205,27.5917,4.994,11.1576,drift: lowest WAPE
+VPA,FY2025-26,1,82.62,82.3106,91.4001,naive,0.0,0.0,0.0,1.3965,naive: lowest WAPE
+VPA,FY2026-27,2,82.62,82.1828,95.3047,naive,0.0,0.0,0.0,1.3965,naive: lowest WAPE
+VPA,FY2027-28,3,82.62,82.0849,98.4136,naive,0.0,0.0,0.0,1.3965,naive: lowest WAPE
+VPA,FY2028-29,4,82.62,82.0024,101.1132,naive,0.0,0.0,0.0,1.3965,naive: lowest WAPE
+VPA,FY2029-30,5,82.62,81.9299,103.5528,naive,0.0,0.0,0.0,1.3965,naive: lowest WAPE
+PPA,FY2025-26,1,154.7796,148.0991,162.6095,linear,2.9051,2.9051,4.0686,7.3068,linear: lowest WAPE
+PPA,FY2026-27,2,161.9849,152.1866,173.6938,linear,4.6552,7.6956,4.0686,7.3068,linear: lowest WAPE
+PPA,FY2027-28,3,169.1902,156.7426,184.2879,linear,4.4481,12.486,4.0686,7.3068,linear: lowest WAPE
+PPA,FY2028-29,4,176.3955,161.4972,194.6937,linear,4.2587,17.2764,4.0686,7.3068,linear: lowest WAPE
+PPA,FY2029-30,5,183.6008,166.3523,205.021,linear,4.0847,22.0669,4.0686,7.3068,linear: lowest WAPE
+SMP,FY2025-26,1,63.95,60.9294,69.6012,naive,0.0,0.0,0.0,2.1407,naive: lowest WAPE
+SMP,FY2026-27,2,63.95,59.7204,72.0858,naive,0.0,0.0,0.0,2.1407,naive: lowest WAPE
+SMP,FY2027-28,3,63.95,58.809,74.0523,naive,0.0,0.0,0.0,2.1407,naive: lowest WAPE
+SMP,FY2028-29,4,63.95,58.0515,75.7517,naive,0.0,0.0,0.0,2.1407,naive: lowest WAPE
+SMP,FY2029-30,5,63.95,57.3922,77.2812,naive,0.0,0.0,0.0,2.1407,naive: lowest WAPE

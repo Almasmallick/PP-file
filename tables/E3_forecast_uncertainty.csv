@@ -1,0 +1,14 @@
+series,model,error q10 per sqrt(h),error q90 per sqrt(h),n backtest errors,interval width FY2029-30 % of forecast,backtest WAPE % (h=1-5)
+DPA,drift,-0.0341,0.0582,25,21.2408,4.6676
+MbPA,naive,-0.0692,0.1213,25,45.5094,8.6805
+JNPA,drift,-0.0329,0.1599,25,50.0794,12.1946
+MoPA,naive,-0.1933,0.1431,25,72.8133,19.82
+NMPA,linear,-0.1135,0.0524,25,34.8492,8.9138
+CoPA,linear,-0.0355,0.0694,25,24.411,5.1328
+VOCPA,naive,-0.0597,0.1323,25,46.9331,10.6095
+ChPA,naive,-0.09,0.0918,25,41.0227,9.4814
+KPL,drift,-0.2059,0.2223,25,101.2949,14.1234
+VPA,naive,-0.0038,0.101,25,26.1716,9.3222
+PPA,linear,-0.0441,0.0493,25,21.0613,4.1434
+SMP,naive,-0.0484,0.0847,25,31.1009,5.6978
+SUM12 (bottom-up),sum of selected port models,-0.0304,0.0636,25,21.8507,5.3172

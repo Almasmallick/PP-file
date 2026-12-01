@@ -1,0 +1,14 @@
+series,capacity FY2024-25 MT,utilisation FY2024-25 %,projected utilisation FY2029-30 % (central),projected utilisation FY2029-30 % (80% low),projected utilisation FY2029-30 % (80% high),first year central >= 60%,headroom FY2029-30 MT (central),band FY2029-30 (central),high-case >= 60%,high-case >= 100%,required capacity <= 60% FY2029-30 MT (central),MAKV 2047 target MTPA,additional capacity needed for <= 60% (central) MT,2047 target already covers FY2030 requirement
+DPA,295.77,50.7692,59.014,54.6863,67.2213,not by FY2029-30,121.2243,40-60%,True,False,290.9095,500,0.0,True
+MbPA,86.5,79.341,79.341,67.9651,104.0727,FY2025-26,17.87,above 60% band,True,True,114.3833,96,27.8833,False
+JNPA,145.87,63.1521,69.9586,64.9913,100.0261,FY2025-26,43.8214,above 60% band,True,True,170.081,160,24.211,False
+MoPA,63.4,28.5962,28.5962,18.5613,39.3831,not by FY2029-30,45.27,below 40% (substantial apparent headroom),False,False,30.2167,63,0.0,True
+NMPA,114.96,40.0226,41.7526,32.3906,46.9411,not by FY2029-30,66.9612,40-60%,False,False,79.9979,108,0.0,True
+CoPA,80.5,46.8944,57.446,53.0678,67.0909,not by FY2029-30,34.256,40-60%,True,False,77.0733,150,0.0,True
+VOCPA,123.46,33.7923,33.7923,29.5669,45.4267,not by FY2029-30,81.74,below 40% (substantial apparent headroom),False,False,69.5333,249,0.0,True
+ChPA,136.0,40.4118,40.4118,33.0438,49.6218,not by FY2029-30,81.04,40-60%,False,False,91.6,135,0.0,True
+KPL,97.0,49.9072,63.6775,40.1842,104.6862,FY2028-29,35.2329,above 60% band,True,True,102.9452,171,5.9452,True
+VPA,154.71,53.4031,53.4031,52.9571,66.9335,not by FY2029-30,72.09,40-60%,True,False,137.7,179,0.0,True
+PPA,289.75,51.9103,63.3652,57.4123,70.7579,FY2028-29,106.1492,above 60% band,True,False,306.0013,600,16.2513,True
+SMP,93.02,68.7487,68.7487,61.6988,83.0802,FY2025-26,29.07,above 60% band,True,False,106.5833,123,13.5633,True
+SUM12,1680.94,50.8567,56.2908,52.5936,64.8936,not by FY2029-30,734.725,40-60%,True,False,1577.0249,2534,0.0,True

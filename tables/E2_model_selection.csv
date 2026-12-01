@@ -1,0 +1,15 @@
+series,selected model,lowest-WAPE model,WAPE % selected (h=1-5),WAPE % best,WAPE % naive,WAPE % selected (h=5),bias % selected,beats naive by pp,eligible models,excluded (non-positive forecast),rationale
+DPA,drift,linear,4.6676,4.0995,10.3251,3.8575,-1.6012,5.6576,"naive, drift, cagr, linear, holt_damped",,"drift: within 1 pp of best (linear), simpler"
+MbPA,naive,linear,8.6805,8.6737,8.6805,7.6541,-4.4628,0.0,"naive, drift, cagr, linear, holt_damped",,"naive: within 1 pp of best (linear), simpler; no model beat naive by > 1 pp"
+JNPA,drift,cagr,12.1946,12.0647,13.6196,18.7746,-10.5504,1.425,"naive, drift, cagr, linear, holt_damped",,"drift: within 1 pp of best (cagr), simpler"
+MoPA,naive,naive,19.82,19.82,19.82,26.0831,6.7343,0.0,"naive, cagr, linear, holt_damped",drift,naive: lowest WAPE
+NMPA,linear,holt_damped,8.9138,7.9231,9.3562,7.0917,4.8591,0.4424,"naive, drift, cagr, linear, holt_damped",,"linear: within 1 pp of best (holt_damped), simpler"
+CoPA,linear,linear,5.1328,5.1328,8.3097,5.6925,1.2021,3.177,"naive, drift, cagr, linear, holt_damped",,linear: lowest WAPE
+VOCPA,naive,drift,10.6095,10.1711,10.6095,11.687,-6.5826,0.0,"naive, drift, cagr, linear, holt_damped",,"naive: within 1 pp of best (drift), simpler; no model beat naive by > 1 pp"
+ChPA,naive,holt_damped,9.4814,8.9013,9.4814,8.0638,-1.7086,0.0,"naive, drift, cagr, linear, holt_damped",,"naive: within 1 pp of best (holt_damped), simpler; no model beat naive by > 1 pp"
+KPL,drift,drift,14.1234,14.1234,22.0936,7.19,-1.9688,7.9702,"naive, drift, cagr, linear, holt_damped",,drift: lowest WAPE
+VPA,naive,naive,9.3222,9.3222,9.3222,15.1183,-8.5386,0.0,"naive, drift, cagr, linear, holt_damped",,naive: lowest WAPE
+PPA,linear,linear,4.1434,4.1434,13.8183,3.4004,-1.5184,9.6748,"naive, drift, cagr, linear, holt_damped",,linear: lowest WAPE
+SMP,naive,naive,5.6978,5.6978,5.6978,5.3504,-2.7007,0.0,"naive, drift, cagr, linear, holt_damped",,naive: lowest WAPE
+SUM12,drift,linear,6.0358,5.2627,9.1925,5.743,-3.5481,3.1567,"naive, drift, cagr, linear, holt_damped",,"drift: within 1 pp of best (linear), simpler"
+SUM12 bottom-up,drift,linear,6.0358,5.2627,9.1925,5.743,-3.5481,3.1567,"naive, drift, cagr, linear, holt_damped",,"drift: within 1 pp of best (linear), simpler"
